@@ -1,1 +1,1 @@
-Welcome to the HFM-Expanded wiki!
+Welcome to the GFM wiki!
